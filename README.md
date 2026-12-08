@@ -17,4 +17,4 @@ Veteran software engineer building aerospace-grade software from pins to pixels.
 
 #### Elsewhere
 
-[Resume](https://benracine.github.io/Ben_Racine_Resume_Nov2026.pdf) · [LinkedIn](https://www.linkedin.com/in/ben-racine) · [Blog](https://medium.com/@benracine) · [X](https://x.com/i3enhamin)
+[Resume](https://benracine.github.io/Ben_Racine_Resume_Nov2026.pdf) · [LinkedIn](https://www.linkedin.com/in/ben-racine) · [Blog](https://medium.com/@mylifewodoor/rust-in-2025-cf50d386f881) · [X](https://x.com/i3enhamin)
